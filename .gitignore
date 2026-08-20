@@ -46,3 +46,5 @@ next-env.d.ts
 
 # private source material — never commit (client PDF has names/address)
 /private/
+
+package-lock.json
