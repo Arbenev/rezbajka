@@ -1,0 +1,27 @@
+/*
+  Self-hosted variable webfonts, subset to: ASCII + Serbian Latin diacritics
+  (Č Ć Ž Š Đ) + Russian Cyrillic + typographic punctuation.
+  ~56 KB for both faces across both languages. No external requests.
+
+  Inter ......... SIL Open Font License 1.1 — display weights (700–900),
+                  optical size pinned to 32 (its display end) for headlines.
+  Inter Tight ... SIL Open Font License 1.1 — body and UI (400–600), a
+                  slightly narrower sibling that keeps long Serbian and
+                  Russian lines compact.
+*/
+
+@font-face {
+  font-family: 'Inter Display';
+  font-style: normal;
+  font-weight: 700 900;
+  font-display: swap;
+  src: url('inter-display.woff2') format('woff2');
+}
+
+@font-face {
+  font-family: 'Inter Tight';
+  font-style: normal;
+  font-weight: 400 600;
+  font-display: swap;
+  src: url('inter-tight.woff2') format('woff2');
+}
