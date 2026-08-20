@@ -23,9 +23,9 @@ function AnnouncementPill({ text }: { text: string }) {
       <span className="relative flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-[#FA93FA] via-[#C967E8] to-[#983AD6]">
         <motion.span
           aria-hidden="true"
-          className="absolute inset-0 rounded-full bg-gradient-to-br from-[#FA93FA] via-[#C967E8] to-[#983AD6] blur-[6px]"
-          animate={{ opacity: [0.5, 1, 0.5] }}
-          transition={{ duration: 2.4, repeat: Infinity, ease: 'easeInOut' }}
+          className="absolute -inset-1 rounded-full bg-gradient-to-br from-[#FA93FA] via-[#C967E8] to-[#983AD6] blur-[6px]"
+          animate={{ opacity: [0.3, 1, 0.3], scale: [0.9, 1.35, 0.9] }}
+          transition={{ duration: 1.6, repeat: Infinity, ease: 'easeInOut' }}
         />
         <Zap className="relative h-3.5 w-3.5 fill-white text-white" strokeWidth={0} />
       </span>
@@ -44,21 +44,21 @@ export function Hero() {
 
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none absolute top-[-12%] left-1/2 h-[560px] w-[920px] -translate-x-1/2 rounded-full bg-[#983AD6]/25 blur-[160px]"
-        animate={{ scale: [1, 1.12, 1], opacity: [0.6, 0.9, 0.6] }}
-        transition={{ duration: 7, repeat: Infinity, ease: 'easeInOut' }}
+        className="pointer-events-none absolute top-[-12%] left-1/2 h-[560px] w-[920px] -translate-x-1/2 rounded-full bg-[#983AD6]/40 blur-[140px]"
+        animate={{ scale: [1, 1.35, 1], opacity: [0.45, 1, 0.45] }}
+        transition={{ duration: 4, repeat: Infinity, ease: 'easeInOut' }}
       />
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none absolute top-[8%] left-[18%] h-[240px] w-[240px] rounded-full bg-[#FA93FA]/20 blur-[120px]"
-        animate={{ x: [0, 40, 0], y: [0, 20, 0], opacity: [0.4, 0.7, 0.4] }}
-        transition={{ duration: 9, repeat: Infinity, ease: 'easeInOut' }}
+        className="pointer-events-none absolute top-[8%] left-[18%] h-[260px] w-[260px] rounded-full bg-[#FA93FA]/40 blur-[100px]"
+        animate={{ x: [0, 70, 0], y: [0, 40, 0], scale: [1, 1.25, 1], opacity: [0.4, 0.9, 0.4] }}
+        transition={{ duration: 6, repeat: Infinity, ease: 'easeInOut' }}
       />
       <motion.div
         aria-hidden="true"
-        className="pointer-events-none absolute top-[14%] right-[16%] h-[200px] w-[200px] rounded-full bg-[#C967E8]/20 blur-[110px]"
-        animate={{ x: [0, -30, 0], y: [0, 24, 0], opacity: [0.35, 0.65, 0.35] }}
-        transition={{ duration: 8, repeat: Infinity, ease: 'easeInOut', delay: 1 }}
+        className="pointer-events-none absolute top-[14%] right-[16%] h-[220px] w-[220px] rounded-full bg-[#C967E8]/40 blur-[90px]"
+        animate={{ x: [0, -60, 0], y: [0, 45, 0], scale: [1, 1.2, 1], opacity: [0.35, 0.85, 0.35] }}
+        transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut', delay: 0.8 }}
       />
 
       <Container className="relative z-20 flex flex-col items-center text-center">
@@ -91,9 +91,9 @@ export function Hero() {
         >
           <motion.span
             aria-hidden="true"
-            className="absolute inset-0 -z-10 rounded-full bg-gradient-to-r from-[#FA93FA] via-[#C967E8] to-[#983AD6] blur-xl"
-            animate={{ opacity: [0.25, 0.55, 0.25] }}
-            transition={{ duration: 2.6, repeat: Infinity, ease: 'easeInOut' }}
+            className="absolute -inset-2 -z-10 rounded-full bg-gradient-to-r from-[#FA93FA] via-[#C967E8] to-[#983AD6] blur-lg"
+            animate={{ opacity: [0.2, 0.95, 0.2], scale: [0.96, 1.06, 0.96] }}
+            transition={{ duration: 1.8, repeat: Infinity, ease: 'easeInOut' }}
           />
           <CtaButton href="#contact" size="lg">
             {t.hero.cta}
