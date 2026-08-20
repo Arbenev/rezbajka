@@ -1,0 +1,9 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - '8080:80'
+    # Uncomment to serve the fallback mp4 from disk instead of baking it into the image:
+    # volumes:
+    #   - ./public/_videos:/usr/share/nginx/html/_videos:ro
