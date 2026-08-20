@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ru" data-lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Rezbajka — авторский дизайн для лазерной резки и 3D-печати</title>
+<meta name="description" content="Авторские файлы для лазерной резки металла и 3D-печати. Каждый эскиз придумывается заново — под ваш дом и вашу историю." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%230b0b0b'/%3E%3Cpath d='M50 20 L58 50 L50 80 L42 50 Z' fill='%23cc6437'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400&family=Inter:wght@400;500&family=Roboto+Mono:wght@400&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+<!-- ============================== NEWS BAR ============================== -->
+<div class="news-bar" role="note">
+  <div class="news-bar__track">
+    <span class="news-bar__item i18n-ru">REZBAJKA • АВТОРСКИЙ ДИЗАЙН ДЛЯ ЛАЗЕРНОЙ РЕЗКИ И 3D-ПЕЧАТИ • ПРИНИМАЮ НОВЫЕ ПРОЕКТЫ</span>
+    <span class="news-bar__item i18n-sr">REZBAJKA • AUTORSKI DIZAJN ZA LASERSKO SEČENJE I 3D ŠTAMPU • PRIMAM NOVE PROJEKTE</span>
+    <span class="news-bar__item i18n-ru">REZBAJKA • АВТОРСКИЙ ДИЗАЙН ДЛЯ ЛАЗЕРНОЙ РЕЗКИ И 3D-ПЕЧАТИ • ПРИНИМАЮ НОВЫЕ ПРОЕКТЫ</span>
+    <span class="news-bar__item i18n-sr">REZBAJKA • AUTORSKI DIZAJN ZA LASERSKO SEČENJE I 3D ŠTAMPU • PRIMAM NOVE PROJEKTE</span>
+  </div>
+</div>
+
+<!-- ============================== HEADER ============================== -->
+<header class="site-header">
+  <div class="wrap site-header__row">
+    <a class="brand-mini" href="#top">
+      <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="60,40 80,60 60,80 40,60" stroke="#ffffff" stroke-width="2"/>
+        <polygon points="60,6 65,38 60,44 55,38" stroke="#ffffff" stroke-width="2"/>
+        <polygon points="60,114 65,82 60,76 55,82" stroke="#ffffff" stroke-width="2"/>
+        <polygon points="114,60 82,65 76,60 82,55" stroke="#ffffff" stroke-width="2"/>
+        <polygon points="6,60 38,65 44,60 38,55" stroke="#ffffff" stroke-width="2"/>
+      </svg>
+      <span class="cond">Rezbajka</span>
+    </a>
+
+    <div class="header-actions">
+      <a class="pill pill--accent" href="#contact">
+        <span class="i18n-ru">Рассказать о своей идее</span>
+        <span class="i18n-sr">Ispričajte mi svoju ideju</span>
+      </a>
+      <button class="pill menu-toggle" type="button" aria-expanded="false" aria-controls="menu-overlay" id="menu-toggle-btn">
+        <span class="menu-toggle__label-open">
+          <span class="i18n-ru">Меню</span>
+          <span class="i18n-sr">Meni</span>
+        </span>
+        <span class="menu-toggle__label-close">
+          <span class="i18n-ru">Закрыть</span>
+          <span class="i18n-sr">Zatvori</span>
+        </span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-overlay" id="menu-overlay">
+  <div class="menu-overlay__top wrap">
+    <span class="cond" style="font-size:14px;">Rezbajka</span>
+    <button class="pill pill--sm" type="button" id="menu-close-btn">
+      <span class="i18n-ru">Закрыть</span>
+      <span class="i18n-sr">Zatvori</span>
+    </button>
+  </div>
+  <nav class="menu-overlay__nav">
+    <a href="#about" class="menu-link"><span class="i18n-ru">О бренде</span><span class="i18n-sr">O brendu</span></a>
+    <a href="#directions" class="menu-link"><span class="i18n-ru">Направления</span><span class="i18n-sr">Pravci</span></a>
+    <a href="#process" class="menu-link"><span class="i18n-ru">Процесс</span><span class="i18n-sr">Proces</span></a>
+    <a href="#why" class="menu-link"><span class="i18n-ru">Почему мы</span><span class="i18n-sr">Zašto mi</span></a>
+    <a href="#contact" class="menu-link"><span class="i18n-ru">Контакты</span><span class="i18n-sr">Kontakt</span></a>
+  </nav>
+  <div class="menu-overlay__footer">
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ru" class="lang-btn">RU</button>
+      <button type="button" data-set-lang="sr" class="lang-btn">SR</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============================== HERO ============================== -->
+<section class="hero" id="top">
+  <div class="hero__atmosphere" aria-hidden="true"></div>
+  <div class="hero__grain" aria-hidden="true"></div>
+  <div class="wrap hero__row">
+    <div class="hero__flank">
+      <span class="i18n-ru">Не из каталога</span>
+      <span class="i18n-sr">Ne iz kataloga</span>
+    </div>
+
+    <div class="hero__center">
+      <svg class="hero__mark" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <polygon points="60,40 80,60 60,80 40,60" stroke="#ffffff" stroke-width="1.5"/>
+        <polygon points="60,6 65,38 60,44 55,38" stroke="#ffffff" stroke-width="1.5"/>
+        <polygon points="60,114 65,82 60,76 55,82" stroke="#ffffff" stroke-width="1.5"/>
+        <polygon points="114,60 82,65 76,60 82,55" stroke="#ffffff" stroke-width="1.5"/>
+        <polygon points="6,60 38,65 44,60 38,55" stroke="#ffffff" stroke-width="1.5"/>
+      </svg>
+      <div class="hero__wordmark cond">Rezbajka</div>
+
+      <h1 class="hero__title cond">
+        <span class="i18n-ru">Дизайн с историей — для лазерной резки и 3D-печати</span>
+        <span class="i18n-sr">Dizajn sa pričom — za lasersko sečenje i 3D štampu</span>
+      </h1>
+
+      <p class="hero__subtitle">
+        <span class="i18n-ru">Авторские файлы для лазерной резки металла и 3D-печати. Каждый эскиз придумывается заново — под ваш дом и вашу историю, а не берётся из каталога.</span>
+        <span class="i18n-sr">Autorski fajlovi za lasersko sečenje metala i 3D štampu. Svaka skica se osmišljava iznova — za vaš dom i vašu priču, a ne uzima iz kataloga.</span>
+      </p>
+
+      <a class="pill pill--accent hero__cta" href="#contact">
+        <span class="i18n-ru">Рассказать о своей идее</span>
+        <span class="i18n-sr">Ispričajte mi svoju ideju</span>
+      </a>
+    </div>
+
+    <div class="hero__flank hero__flank--right">
+      <span class="i18n-ru">Сделано под вашу историю</span>
+      <span class="i18n-sr">Napravljeno za vašu priču</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== BRAND STORY (bone inversion) ============================== -->
+<section class="story" id="about">
+  <div class="wrap story__grid">
+    <div>
+      <p class="story__eyebrow">
+        <span class="i18n-ru">О бренде</span>
+        <span class="i18n-sr">O brendu</span>
+      </p>
+      <p class="story__quote">
+        <span class="i18n-ru">Рассказ в металле, а не орнамент</span>
+        <span class="i18n-sr">Priča u metalu, a ne ornament</span>
+      </p>
+    </div>
+
+    <div class="story__body">
+      <p class="i18n-ru">Rezbajka — это не магазин готовых файлов. Здесь не листают каталог и не берут то, что уже резали для соседа. Каждый эскиз рождается заново — под конкретного человека, его дом, его привычки и его чувство юмора.</p>
+      <p class="i18n-ru">Первым большим проектом в этом стиле стал семейный забор-комикс: десять панелей, где каждая — отдельный эпизод из жизни семьи, а героями стали животные-персонажи заказчиков. Получился рассказ в металле, а не орнамент. Этот же принцип лежит в основе всего, что делает Rezbajka.</p>
+
+      <p class="i18n-sr">Rezbajka nije prodavnica gotovih fajlova. Ovde se ne bira iz kataloga i ne uzima ono što je već isečeno za komšiju. Svaki dizajn nastaje iznova — za konkretnu osobu, njen dom, njene navike i smisao za humor.</p>
+      <p class="i18n-sr">Prvi veliki projekat u ovom stilu bila je porodična ograda-strip: deset panela, svaki kao poseban epizod iz života porodice, sa likovima-životinjama naručilaca. Ispala je priča u metalu, a ne ornament. Isti princip stoji iza svega što Rezbajka radi.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== DIRECTIONS ============================== -->
+<section class="section" id="directions">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">
+        <span class="i18n-ru">Чем я занимаюсь</span>
+        <span class="i18n-sr">Čime se bavim</span>
+      </p>
+      <h2 class="section-head__title cond">
+        <span class="i18n-ru">Два направления — один подход</span>
+        <span class="i18n-sr">Dva pravca — jedan pristup</span>
+      </h2>
+    </div>
+
+    <div class="cards-grid">
+      <article class="system-card system-card--metal">
+        <div class="system-card__atmosphere" aria-hidden="true"></div>
+        <div class="system-card__content">
+          <span class="badge system-card__badge">01</span>
+          <h3 class="system-card__title cond">
+            <span class="i18n-ru">Металл: заборы и декоративные панели</span>
+            <span class="i18n-sr">Metal: ograde i dekorativni paneli</span>
+          </h3>
+          <p class="system-card__body">
+            <span class="i18n-ru">Авторские панели для забора или фасада, где каждый элемент — часть общего сюжета. От первого эскиза до технического DXF-файла, готового к резке без доработок.</span>
+            <span class="i18n-sr">Autorski paneli za ogradu ili fasadu, gde je svaki element deo zajedničke priče. Od prve skice do tehničkog DXF fajla, spremnog za sečenje bez doterivanja.</span>
+          </p>
+        </div>
+      </article>
+
+      <article class="system-card system-card--print">
+        <div class="system-card__atmosphere" aria-hidden="true"></div>
+        <div class="system-card__content">
+          <span class="badge system-card__badge">02</span>
+          <h3 class="system-card__title cond">
+            <span class="i18n-ru">3D-печать: подарки и интерьер</span>
+            <span class="i18n-sr">3D štampa: pokloni i enterijer</span>
+          </h3>
+          <p class="system-card__body">
+            <span class="i18n-ru">Авторские 3D-модели для вещей, которых не купить в обычном магазине:</span>
+            <span class="i18n-sr">Autorski 3D modeli za stvari koje se ne kupuju u običnoj prodavnici:</span>
+          </p>
+          <ul class="system-card__list">
+            <li><span class="i18n-ru">Подарочные коробки и конверты необычной формы</span><span class="i18n-sr">Poklon kutije i koverte neobičnog oblika</span></li>
+            <li><span class="i18n-ru">Светильники, вазы, горшки для цветов и органайзеры, придуманные под конкретное пространство</span><span class="i18n-sr">Lampe, vaze, saksije za cveće i organizatori, osmišljeni za konkretan prostor</span></li>
+            <li><span class="i18n-ru">Подарочные фигурки людей — с иронией и гротеском, без претензии на портретное сходство</span><span class="i18n-sr">Poklon figurice ljudi — sa ironijom i grotesknim humorom, bez pretenzije na portretsku sličnost</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== PROCESS ============================== -->
+<section class="section" id="process">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">
+        <span class="i18n-ru">Процесс</span>
+        <span class="i18n-sr">Proces</span>
+      </p>
+      <h2 class="section-head__title cond">
+        <span class="i18n-ru">Как это происходит</span>
+        <span class="i18n-sr">Kako to izgleda</span>
+      </h2>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <span class="badge">01</span>
+        <p class="step__body">
+          <span class="i18n-ru">Вы рассказываете о задаче — доме, человеке, поводе для подарка, о том, что важно и что нравится</span>
+          <span class="i18n-sr">Ispričate mi o zadatku — domu, osobi, povodu za poklon, o tome šta vam je važno i šta vam se sviđa</span>
+        </p>
+      </div>
+      <div class="step">
+        <span class="badge">02</span>
+        <p class="step__body">
+          <span class="i18n-ru">Разрабатываю концепцию в своём авторском стиле — с эскизами и вариантами на выбор</span>
+          <span class="i18n-sr">Razvijam koncept u svom autorskom stilu — sa skicama i varijantama za izbor</span>
+        </p>
+      </div>
+      <div class="step">
+        <span class="badge">03</span>
+        <p class="step__body">
+          <span class="i18n-ru">Готовлю технический файл (DXF или STL), готовый к резке или печати без доработок</span>
+          <span class="i18n-sr">Pripremam tehnički fajl (DXF ili STL), spreman za sečenje ili štampu bez doterivanja</span>
+        </p>
+      </div>
+      <div class="step">
+        <span class="badge">04</span>
+        <p class="step__body">
+          <span class="i18n-ru">Вы получаете файл или готовое изделие — как договоримся</span>
+          <span class="i18n-sr">Dobijate fajl ili gotov proizvod — po dogovoru</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== WHY ============================== -->
+<section class="section" id="why">
+  <div class="wrap">
+    <div class="section-head">
+      <p class="eyebrow">
+        <span class="i18n-ru">Преимущества</span>
+        <span class="i18n-sr">Prednosti</span>
+      </p>
+      <h2 class="section-head__title cond">
+        <span class="i18n-ru">Почему Rezbajka</span>
+        <span class="i18n-sr">Zašto Rezbajka</span>
+      </h2>
+    </div>
+
+    <div class="reasons">
+      <div class="reason">
+        <span class="reason__mark" aria-hidden="true"></span>
+        <p class="reason__text">
+          <span class="i18n-ru">Каждый проект придумывается заново, а не собирается из готовых заготовок</span>
+          <span class="i18n-sr">Svaki projekat se osmišljava iznova, ne sklapa od gotovih delova</span>
+        </p>
+      </div>
+      <div class="reason">
+        <span class="reason__mark" aria-hidden="true"></span>
+        <p class="reason__text">
+          <span class="i18n-ru">Технически чистые файлы: резка и печать проходят без доработок</span>
+          <span class="i18n-sr">Tehnički čisti fajlovi: sečenje i štampa idu bez doterivanja</span>
+        </p>
+      </div>
+      <div class="reason">
+        <span class="reason__mark" aria-hidden="true"></span>
+        <p class="reason__text">
+          <span class="i18n-ru">За плечами — крупный авторский проект полного цикла, от идеи до установки</span>
+          <span class="i18n-sr">Iza mene stoji veliki autorski projekat rađen od ideje do postavljanja</span>
+        </p>
+      </div>
+      <div class="reason">
+        <span class="reason__mark" aria-hidden="true"></span>
+        <p class="reason__text">
+          <span class="i18n-ru">Официальная работа через зарегистрированное ИП</span>
+          <span class="i18n-sr">Zvanično poslovanje preko registrovane radnje</span>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== CTA / CONTACT ============================== -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="cta">
+      <div>
+        <h2 class="cta__title cond">
+          <span class="i18n-ru">Расскажите, что задумали — отвечу с первыми набросками</span>
+          <span class="i18n-sr">Recite mi šta ste zamislili — javiću se sa prvim skicama</span>
+        </h2>
+        <p class="cta__note">
+          <span class="i18n-ru">Обычно отвечаю в течение одного-двух дней.</span>
+          <span class="i18n-sr">Obično odgovaram u roku od jednog do dva dana.</span>
+        </p>
+      </div>
+
+      <form class="form" id="contact-form" novalidate>
+        <div class="field">
+          <label for="field-name"><span class="i18n-ru">Имя</span><span class="i18n-sr">Ime</span></label>
+          <input type="text" id="field-name" name="name" required autocomplete="name" />
+        </div>
+        <div class="field">
+          <label for="field-contact">
+            <span class="i18n-ru">Контакт (телефон/email)</span>
+            <span class="i18n-sr">Kontakt (telefon/email)</span>
+          </label>
+          <input type="text" id="field-contact" name="contact" required autocomplete="email" />
+        </div>
+        <div class="field">
+          <label for="field-project">
+            <span class="i18n-ru">О проекте (пару слов, что задумали)</span>
+            <span class="i18n-sr">O projektu (par reči o tome šta ste zamislili)</span>
+          </label>
+          <textarea id="field-project" name="project" rows="3"></textarea>
+        </div>
+        <button type="submit" class="pill form__submit">
+          <span class="i18n-ru">Отправить</span>
+          <span class="i18n-sr">Pošalji</span>
+        </button>
+        <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ============================== FOOTER ============================== -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="site-footer__row">
+      <a class="site-footer__brand" href="#top">
+        <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <polygon points="60,40 80,60 60,80 40,60" stroke="#ffffff" stroke-width="2"/>
+          <polygon points="60,6 65,38 60,44 55,38" stroke="#ffffff" stroke-width="2"/>
+          <polygon points="60,114 65,82 60,76 55,82" stroke="#ffffff" stroke-width="2"/>
+          <polygon points="114,60 82,65 76,60 82,55" stroke="#ffffff" stroke-width="2"/>
+          <polygon points="6,60 38,65 44,60 38,55" stroke="#ffffff" stroke-width="2"/>
+        </svg>
+        <span>Rezbajka</span>
+      </a>
+
+      <nav class="site-footer__nav">
+        <a href="#about"><span class="i18n-ru">О бренде</span><span class="i18n-sr">O brendu</span></a>
+        <a href="#directions"><span class="i18n-ru">Направления</span><span class="i18n-sr">Pravci</span></a>
+        <a href="#process"><span class="i18n-ru">Процесс</span><span class="i18n-sr">Proces</span></a>
+        <a href="#why"><span class="i18n-ru">Почему мы</span><span class="i18n-sr">Zašto mi</span></a>
+        <a href="#contact"><span class="i18n-ru">Контакты</span><span class="i18n-sr">Kontakt</span></a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" data-set-lang="ru" class="lang-btn">RU</button>
+        <button type="button" data-set-lang="sr" class="lang-btn">SR</button>
+      </div>
+    </div>
+
+    <div class="site-footer__bottom">
+      <span class="site-footer__legal">
+        <span class="i18n-ru">© 2026 Rezbajka. Все права защищены.</span>
+        <span class="i18n-sr">© 2026 Rezbajka. Sva prava zadržana.</span>
+      </span>
+      <span class="site-footer__legal">
+        <span class="i18n-ru">Дизайн в стиле Ciridae</span>
+        <span class="i18n-sr">Dizajn u stilu Ciridae</span>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/script.js"></script>
+</body>
+</html>
