@@ -1,36 +1,9 @@
 services:
-  app:
+  web:
     build: .
+    image: rezbajka:latest
     restart: unless-stopped
-    env_file:
-      - .env
-    healthcheck:
-      # No curl/wget in the slim image — Node 22 has built-in fetch, so a
-      # one-liner covers the healthcheck without adding a package.
-      test: ["CMD", "node", "-e", "fetch('http://localhost:3000/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
-      interval: 30s
-      timeout: 5s
-      retries: 3
-      start_period: 10s
-    expose:
-      - "3000"
-
-  caddy:
-    image: caddy:2-alpine
-    restart: unless-stopped
-    env_file:
-      - .env
-    depends_on:
-      app:
-        condition: service_healthy
     ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile:ro
-      - caddy_data:/data
-      - caddy_config:/config
-
-volumes:
-  caddy_data:
-  caddy_config:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production

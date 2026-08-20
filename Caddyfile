@@ -1,7 +1,0 @@
-# SITE_DOMAIN comes from .env (see .env.example). Caddy issues and renews
-# the TLS certificate automatically the first time it sees real traffic on
-# that domain — nothing else to configure.
-{$SITE_DOMAIN:rezbajka.example} {
-	reverse_proxy app:3000
-	encode gzip zstd
-}

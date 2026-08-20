@@ -1,0 +1,164 @@
+@import "tailwindcss";
+
+:root {
+  --cream: #fbf8f2;
+  --cream-soft: #f5efe3;
+  --card: #fffefb;
+  --ink: #363028;
+  --ink-soft: #7c7266;
+  --line: #ece3d2;
+  --amber: #dd7f3d;
+  --amber-dark: #b8672f;
+  --amber-soft: #f8e6d3;
+  --sage: #7e9c80;
+  --sage-soft: #e6ede4;
+  --rust: #c17a63;
+}
+
+@theme inline {
+  --color-cream: var(--cream);
+  --color-cream-soft: var(--cream-soft);
+  --color-card: var(--card);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-amber: var(--amber);
+  --color-amber-dark: var(--amber-dark);
+  --color-amber-soft: var(--amber-soft);
+  --color-sage: var(--sage);
+  --color-sage-soft: var(--sage-soft);
+  --color-rust: var(--rust);
+
+  --font-display: var(--font-playfair), ui-serif, Georgia, serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  --animate-draw: draw 1.6s cubic-bezier(0.65, 0, 0.35, 1) forwards;
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 22s linear infinite;
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+      filter: blur(6px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+      filter: blur(0);
+    }
+  }
+  @keyframes draw {
+    to {
+      stroke-dashoffset: 0;
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0) rotate(var(--tw-rotate, 0deg));
+    }
+    50% {
+      transform: translateY(-10px) rotate(var(--tw-rotate, 0deg));
+    }
+  }
+}
+
+* {
+  border-color: var(--color-line);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-amber);
+  color: var(--color-cream);
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* subtle paper grain so flat cream backgrounds don't look sterile */
+.grain {
+  position: relative;
+}
+.grain::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.14;
+  mix-blend-mode: multiply;
+  background-image: radial-gradient(
+      circle at 1px 1px,
+      rgba(54, 48, 40, 0.14) 1px,
+      transparent 0
+    );
+  background-size: 3px 3px;
+}
+
+/* glassmorphism surfaces — translucent panels over the blurred blob backdrop */
+.glass {
+  background: rgba(255, 254, 251, 0.5);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 8px 30px -14px rgba(54, 48, 40, 0.16);
+}
+.glass-strong {
+  background: rgba(255, 254, 251, 0.68);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 20px 50px -20px rgba(54, 48, 40, 0.18);
+}
+.glass-soft {
+  background: rgba(255, 254, 251, 0.35);
+  backdrop-filter: blur(14px) saturate(150%);
+  -webkit-backdrop-filter: blur(14px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+}
+.glass-dark {
+  background: rgba(54, 48, 40, 0.72);
+  backdrop-filter: blur(22px) saturate(140%);
+  -webkit-backdrop-filter: blur(22px) saturate(140%);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* puffy glass — glass with a gentle convex, embossed lift */
+.glass-convex {
+  background: linear-gradient(
+    165deg,
+    rgba(255, 255, 255, 0.68),
+    rgba(255, 254, 251, 0.28)
+  );
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(255, 255, 255, 0.75);
+  box-shadow:
+    0 20px 40px -18px rgba(54, 48, 40, 0.32),
+    inset 0 2px 2px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(54, 48, 40, 0.08),
+    inset 0 -22px 30px -20px rgba(54, 48, 40, 0.3);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+.glass-convex:hover {
+  transform: translateY(-4px);
+  box-shadow:
+    0 26px 46px -18px rgba(54, 48, 40, 0.36),
+    inset 0 2px 2px rgba(255, 255, 255, 0.95),
+    inset 0 -1px 1px rgba(54, 48, 40, 0.08),
+    inset 0 -22px 30px -20px rgba(54, 48, 40, 0.3);
+}

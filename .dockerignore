@@ -1,11 +1,9 @@
 node_modules
 .next
 .git
-.env
-.env.*
+npm-debug.log*
+.env*
 !.env.example
-private
-*.log
-docs
-PLAN.md
+Dockerfile
+.dockerignore
 README.md
